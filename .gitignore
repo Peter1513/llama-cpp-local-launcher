@@ -1,0 +1,38 @@
+# Local machine config
+configs/llama-config.local.cmd
+
+# User-provided model files
+models/*
+model/*
+*.gguf
+*.safetensors
+*.bin
+
+# Keep model directory placeholders
+!models/.gitkeep
+!model/.gitkeep
+
+# User-provided llama.cpp release artifacts / local vendor payload
+vendor/llama.cpp/archives/
+vendor/llama.cpp/extracted/
+vendor/llama.cpp/bin/
+vendor/llama.cpp/build/
+vendor/llama.cpp/*.zip
+vendor/llama.cpp/*.7z
+vendor/llama.cpp/*.tar
+vendor/llama.cpp/*.tar.gz
+vendor/llama.cpp/*.exe
+vendor/llama.cpp/*.dll
+
+# Runtime / debug / temporary workspace
+logs/
+temp/
+*.log
+*.tmp
+*.bak
+*.bad
+*.new
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
